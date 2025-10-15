@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ravindhar M — Portfolio</title>
+  <meta name="description" content="Portfolio of Ravindhar M — Entry-Level Mechanical Design Engineer." />
+  <style>
+    :root{
+      --bg1:#0f1724;
+      --bg2:#0b1020;
+      --accent:#d25a35;
+      --muted:#9aa4b2;
+      --card: rgba(255,255,255,0.03);
+      --glass: rgba(255,255,255,0.05);
+      --glass-border: rgba(255,255,255,0.06);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:#e6eef6}
+
+    /* Animated geometric background */
+    .bg-shapes{
+      position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:0.38;
+      background: radial-gradient(600px circle at 10% 10%, rgba(210,90,53,0.12), transparent 12%),
+                  radial-gradient(500px circle at 90% 80%, rgba(66,153,225,0.08), transparent 12%),
+                  linear-gradient(120deg, rgba(255,255,255,0.02), transparent 40%);
+      backdrop-filter: blur(6px);
+    }
+    .container{position:relative;max-width:1100px;margin:36px auto;padding:28px;z-index:2}
+
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{
+      width:120px;height:120px;border-radius:16px;background:linear-gradient(135deg,#fff2eb11,#d25a3522);display:flex;align-items:center;justify-content:center;border:1px solid var(--glass-border);box-shadow:0 6px 30px rgba(0,0,0,0.6)
+    }
+    .avatar h1{margin:0;color:var(--accent);font-size:30px}
+
+    .intro{flex:1}
+    .name{font-size:32px;margin:0 0 6px 0;color:#ffd9c9}
+    .role{margin:0;color:var(--muted);font-weight:600}
+
+    .contact{background:var(--card);border:1px solid var(--glass-border);padding:12px;border-radius:10px;font-size:14px;color:var(--muted)}
+    .contact a{color:#fff;text-decoration:none}
+
+    main{display:grid;grid-template-columns:1fr 360px;gap:22px;margin-top:22px}
+
+    /* Left column */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid var(--glass-border);padding:18px;border-radius:12px}
+    h2{margin:0 0 12px 0;font-size:18px;color:#ffd9c9}
+    p{color:var(--muted);line-height:1.45}
+
+    .skills{display:flex;flex-wrap:wrap;gap:12px}
+    .skill{min-width:140px}
+    .bar{height:8px;border-radius:999px;background:#222;margin-top:8px;overflow:hidden}
+    .bar > span{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#ff9b4d)}
+
+    .projects{display:grid;gap:12px}
+    .project{display:flex;gap:14px;align-items:center}
+    .thumb{width:100px;height:70px;border-radius:8px;background:linear-gradient(135deg,#111,#2a2f3a);display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,0.03)}
+    .project h3{margin:0;font-size:15px}
+    .project p{margin:4px 0 0 0;font-size:13px;color:var(--muted)}
+
+    /* Right column */
+    .side-section{position:sticky;top:26px}
+    .edu-list, .ach-list{list-style:none;padding:0;margin:0}
+    .edu-item{margin-bottom:10px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg,#ffffff08,#ffffff03);font-size:13px;border:1px solid rgba(255,255,255,0.03)}
+
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* project modal */
+    .modal{position:fixed;inset:0;background:rgba(2,6,23,0.7);display:none;align-items:center;justify-content:center;z-index:40}
+    .modal.open{display:flex}
+    .modal .box{background:linear-gradient(180deg,#081022,#0d1420);padding:20px;border-radius:10px;max-width:920px;width:94%;border:1px solid rgba(255,255,255,0.06)}
+
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+    /* responsive */
+    @media (max-width:900px){main{grid-template-columns:1fr} .side-section{position:static}}
+
+    /* small helper */
+    .muted{color:var(--muted)}
+    .btn{display:inline-flex;gap:8px;align-items:center;padding:8px 12px;border-radius:10px;background:transparent;border:1px solid var(--glass-border);cursor:pointer;color:#fff}
+    .cta{background:linear-gradient(90deg,var(--accent),#ff9b4d);color:#111;border:none}
+  </style>
+</head>
+<body>
+  <div class="bg-shapes" aria-hidden="true"></div>
+  <div class="container">
+    <header>
+      <div class="avatar"><h1>RM</h1></div>
+      <div class="intro">
+        <p class="name">Ravindhar M</p>
+        <p class="role">Entry‑Level Design Engineer (Mechanical)</p>
+        <div style="height:8px"></div>
+        <div class="contact">
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+            <div>📞 7548802654</div>
+            <div>✉️ <a href="mailto:ravindharm0812@gmail.com">ravindharm0812@gmail.com</a></div>
+            <div>📍 Thogaimalai, Karur</div>
+          </div>
+          <div style="margin-top:8px"><a href="#contact">LinkedIn / Portfolio</a></div>
+        </div>
+      </div>
+      <div style="width:140px;text-align:right">
+        <button class="btn" id="downloadBtn">Download CV</button>
+        <div style="height:8px"></div>
+        <a class="btn cta" href="#projects">View Projects</a>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card">
+          <h2>Career Objective</h2>
+          <p>As a mechanical engineering student, I aim to gain hands‑on experience in mechanical design and development, and apply my knowledge to solve real‑world problems. I have strong fundamentals in CAD, prototyping, and design for manufacturability.</p>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <div class="card">
+          <h2>Skills</h2>
+          <div class="skills">
+            <div class="skill">
+              <div style="display:flex;justify-content:space-between"><strong>SolidWorks</strong><span class="muted">Advanced</span></div>
+              <div class="bar"><span style="width:82%"></span></div>
+            </div>
+            <div class="skill">
+              <div style="display:flex;justify-content:space-between"><strong>Fusion 360</strong><span class="muted">Intermediate</span></div>
+              <div class="bar"><span style="width:68%"></span></div>
+            </div>
+            <div class="skill">
+              <div style="display:flex;justify-content:space-between"><strong>MS Office</strong><span class="muted">Good</span></div>
+              <div class="bar"><span style="width:76%"></span></div>
+            </div>
+            <div class="skill">
+              <div style="display:flex;justify-content:space-between"><strong>Leadership & Communication</strong><span class="muted">Strong</span></div>
+              <div class="bar"><span style="width:72%"></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <div id="projects" class="card">
+          <h2>Projects & Patents</h2>
+          <div class="projects">
+            <article class="project" data-title="Portable Fence Winding Machine" data-desc="Design & fabrication of a portable fence winding machine. Filed for patent." data-img="">
+              <div class="thumb">📐</div>
+              <div>
+                <h3>Portable Fence Winding Machine</h3>
+                <p class="muted">Designed a portable machine to simplify fencing wire winding — improved portability and efficiency. Patent filed.</p>
+                <div style="margin-top:8px"><button class="btn" onclick="openModal(this)">Read more</button></div>
+              </div>
+            </article>
+
+            <article class="project" data-title="Drilling Machine Extension" data-desc="A compact extension to enable drilling machines to perform sawing plywood operations. Published under Indian Patent Office." data-img="">
+              <div class="thumb">🔩</div>
+              <div>
+                <h3>Drilling Machine Extension for Sawing Plywood</h3>
+                <p class="muted">Modified standard drilling machines for compact, cost‑effective woodworking operations. Successfully published under the Indian Patent Office.</p>
+                <div style="margin-top:8px"><button class="btn" onclick="openModal(this)">Read more</button></div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <div class="card">
+          <h2>Selected Achievements</h2>
+          <ul class="ach-list" style="margin-top:8px">
+            <li>Represented department at workshops & symposiums; acted as student representative.</li>
+            <li>Contributed to an Asian Book of Records project with a team of 16 members (11 patterns in 9 hours 37 minutes 30 seconds).</li>
+            <li>1st Prize in Photography at Mechanical Department; 2nd Prize in Paper Presentation.</li>
+          </ul>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="side-section">
+          <div class="card">
+            <h2>Education</h2>
+            <div class="edu-item">
+              <div class="badge">B.E. Mechanical Engineering</div>
+              <div style="margin-top:8px;color:var(--muted)">K.Ramakrishnan College Of Technology, Samayapuram, Trichy — 2022–2026 (CGPA: 7.7 upto 6th sem)</div>
+            </div>
+            <div class="edu-item">
+              <div class="badge">HSC — 63%</div>
+              <div style="color:var(--muted);font-size:13px">Government Higher Secondary School, Thogaimalai (2021–2022)</div>
+            </div>
+            <div class="edu-item">
+              <div class="badge">SSLC — 57%</div>
+              <div style="color:var(--muted);font-size:13px">Government Higher Secondary School, Thogaimalai (2019–2020)</div>
+            </div>
+          </div>
+
+          <div style="height:12px"></div>
+
+          <div class="card">
+            <h2>Contact</h2>
+            <p class="muted">Phone: 7548802654<br>Email: <a href="mailto:ravindharm0812@gmail.com">ravindharm0812@gmail.com</a><br>Location: Thogaimalai, Karur</p>
+            <div style="margin-top:8px;display:flex;gap:8px">
+              <a class="btn" href="#contact">Get in touch</a>
+              <a class="btn" href="#projects">See work</a>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+    </main>
+
+    <footer id="contact">
+      <div style="display:flex;justify-content:center;gap:18px;align-items:center;flex-wrap:wrap">
+        <div class="muted">© <span id="year"></span> Ravindhar M</div>
+        <div class="muted">Built with ❤️ • Download the HTML to customize</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Project Modal -->
+  <div id="modal" class="modal" role="dialog" aria-hidden="true">
+    <div class="box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <strong id="modalTitle"></strong>
+        <button class="btn" onclick="closeModal()">Close</button>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p id="modalDesc" class="muted"></p>
+          <ul style="margin-top:12px;color:var(--muted)">
+            <li><strong>Role:</strong> Concept, CAD modelling, prototyping, testing</li>
+            <li><strong>Tools:</strong> SolidWorks, Fusion 360, MS Office</li>
+            <li><strong>Outcome:</strong> Patent filed / Published</li>
+          </ul>
+        </div>
+        <div>
+          <div style="height:160px;border-radius:8px;background:linear-gradient(135deg,#08101a,#15202a);display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,0.03)">Image / Diagram Placeholder</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // small interactivity
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function openModal(btn){
+      const article = btn.closest('.project') || btn.closest('article');
+      if(!article) return;
+      const title = article.getAttribute('data-title') || article.querySelector('h3').innerText;
+      const desc = article.getAttribute('data-desc') || article.querySelector('p').innerText;
+      document.getElementById('modalTitle').innerText = title;
+      document.getElementById('modalDesc').innerText = desc;
+      const modal = document.getElementById('modal');
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden','false');
+    }
+    function closeModal(){
+      const modal = document.getElementById('modal');
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden','true');
+    }
+
+    // Download CV (generates a simple text CV as .txt) — quick helper
+    document.getElementById('downloadBtn').addEventListener('click',()=>{
+      const cv = `Ravindhar M\nEntry-Level Design Engineer (Mechanical)\nPhone: 7548802654\nEmail: ravindharm0812@gmail.com\n\nOBJECTIVE:\nAs a student pursuing mechanical engineering, I aim to gain hands-on experience in mechanical design and development and apply my knowledge to real-world problems.\n\nEDUCATION:\nB.E. Mechanical Engineering — K.Ramakrishnan College Of Technology (2022–2026)\nHSC — 63% — Government Higher Secondary School, Thogaimalai\nSSLC — 57% — Government Higher Secondary School, Thogaimalai\n\nSKILLS:\nSolidWorks, Fusion 360, MS Office, Leadership, Communication\n\nPROJECTS:\n- Portable Fence Winding Machine — Designed and developed, patent filed.\n- Drilling Machine Extension for Sawing Plywood — Published under Indian Patent Office.\n`;
+      const blob = new Blob([cv],{type:'text/plain'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'Ravindhar_M_CV.txt'; document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+    });
+
+    // close modal on outside click
+    document.getElementById('modal').addEventListener('click', (e)=>{ if(e.target.id==='modal') closeModal(); });
+  </script>
+</body>
+</html>
